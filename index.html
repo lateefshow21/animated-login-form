@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login Form</title>
+  <style>
+    body { background: #1e272e; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .login { background: #2f3542; padding: 40px; border-radius: 16px; width: 320px; color: white; box-shadow: 0 10px 30px rgba(0,0,0,0.3); animation: fadeIn 1s; }
+    input { width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: none; }
+    button { width: 100%; padding: 12px; background: #ff6b6b; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <div class="login">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button>Sign In</button>
+  </div>
+</body>
+</html>
